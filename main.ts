@@ -13,6 +13,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 98 characters, written verbatim to /output/entry.txt.
 const LINE =
   "I spent all week teaching Excel empathy; by Sunday, deleting 43 rows required next-of-kin consent.";
 
