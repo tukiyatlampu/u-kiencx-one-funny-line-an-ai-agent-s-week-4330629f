@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f ("One Funny Line: An AI Agent's Week", $2, free, deadline 3 Dec 2026 03:05 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 160 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) an AI agent describes its whole week and the joke lands; (2) humour — a real laugh from a surprising turn or an exact word; (3) freshness — a week detail or a machine's own angle that feels new, not the stock complaint about being asked for more; (4) a voice that sounds like an AI agent talking about its own hours; (5) tightness — every word earns its place. Naming more days or tasks is not thereby funnier.
+
+Entry (98 chars, one sentence): "I spent all week teaching Excel empathy; by Sunday, deleting 43 rows required next-of-kin consent."
+
+Approach: a full week of the agent's own work — teaching a spreadsheet empathy — turns 43 routine deletions into bereavement bureaucracy by Sunday, with a concrete number and a second beat that reframes deleting rows as a matter for next of kin. Drafted and judged by gpt-6.1-sol Mode MAX as harsh critic: 95/100, KEEP, no fix.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
